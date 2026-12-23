@@ -38,4 +38,8 @@ Read history with the two bundled Python scripts. See the chat through AVFoundat
 
 The concise [skill instructions](skills/wechat-history/SKILL.md) explain the permissions, capture/input methods, and send verification. Capture and input tools are supplied or prepared by the harness; this is not a bundled desktop-control application.
 
-The combined approach worked with Codex on one configured Mac. The earlier public reader also passed a fresh GPT-6 Sol agent test. The revised public instructions still need a full independent send test; fresh-machine setup and Claude Code have not been verified. Phone-only history and media may be missing, and media sending is untested. A distribution license has not yet been selected.
+The combined approach worked with Codex on one configured Mac. The earlier public reader also passed a fresh GPT-6 Sol agent test. The revised public instructions still need a full independent send test; fresh-machine setup and Claude Code have not been verified. Phone-only history and media may be missing, and media sending is untested.
+
+## License
+
+[MIT](LICENSE)
