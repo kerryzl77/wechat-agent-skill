@@ -16,7 +16,11 @@ Copy [`skills/wechat-history`](skills/wechat-history) into your agent's skills d
 | Codex | `~/.codex/skills/` | `$wechat-history` |
 | Claude Code | `~/.claude/skills/` | `/wechat-history` |
 
-The agent can also select it automatically when you ask about WeChat. For another harness, load `SKILL.md` and make its scripts available. Back up any existing skill of the same name before replacing it.
+Automatic selection can miss a request. For a one-off task, start your prompt with the invocation above. For repeated use in a Codex project, you can add this line to `AGENTS.md`:
+
+> For WeChat tasks, read the installed wechat-history SKILL.md before accessing chat data or controlling the app.
+
+For another harness, load `SKILL.md` and make its scripts available. Back up any existing skill of the same name before replacing it.
 
 ## Local setup
 
